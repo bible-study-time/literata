@@ -1,5 +1,7 @@
 # Literata
 
+> **About this fork.** In Literata 3.103 a Greek capital with a breathing or accent (Ἰ, Ἔ, Ώ) is as wide as the plain capital, and its marks are drawn outside its box, over the space before the word: "εἰς Ἱεροσόλυμα" reads like one word ([issue 56](https://github.com/googlefonts/literata/issues/56)). In this branch the two variable fonts in `fonts/variable/` give these capitals the width their marks need, at every weight and optical size. Nothing is redrawn and no other glyph changes; the static fonts and the sources are the original ones. The change is made by `scripts/patch_greek_capitals.py`, which also checks it (`--check OLD.ttf NEW.ttf`).
+
 ![Literata specimen](./Documentation/promo/3%20Yellow/1.jpg)
 
 Now in its third version, Literata is a distinct variable font family for digital text. Originally created as the brand typeface for Google Play Books, it exceeds the strict needs of a comfortable reading experience on any device, screen resolution, or font size. The family has matured into a full-fledged digital publishing toolbox — headline, paragraph, and caption text.
